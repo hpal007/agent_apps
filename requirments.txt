@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langgraph
+langchain-core
+langchain-groq
+langchain-ollama
+python-dotenv
+
+
+
+
